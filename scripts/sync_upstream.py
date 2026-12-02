@@ -240,6 +240,12 @@ def convert_pstack_tree(src_pstack: Path, dest_root: Path) -> dict[str, Any]:
     for root_file in ("LICENSE", ".gitignore"):
         if (src_pstack / root_file).is_file():
             shutil.copy2(src_pstack / root_file, dest_root / root_file)
+    gitignore_path = dest_root / ".gitignore"
+    existing_gi = gitignore_path.read_text(encoding="utf-8") if gitignore_path.is_file() else ""
+    for pattern in ("__pycache__/", "*.pyc"):
+        if pattern not in existing_gi:
+            existing_gi = existing_gi.rstrip("\n") + f"\n{pattern}\n"
+    gitignore_path.write_text(existing_gi, encoding="utf-8")
 
     # Convert agents to official Antigravity agent schema
     agents_dir = dest_root / "agents"
