@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pstack-agy-plugin",
+  "displayName": "pstack",
+  "version": "0.15.50",
+  "description": "Rigorous agent workflows, engineering principles, and multi-agent playbooks for Antigravity, synced from cursor/plugins/pstack.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use /poteto-mode to tackle a bug or feature with rigorous engineering principles",
+    "Use /poteto-help to find the right pstack skill or playbook for my task",
+    "Use /interrogate to review my current diff across multiple perspectives"
+  ],
+  "author": {
+    "name": "Lauren Tan (adapted for Antigravity)"
+  },
+  "homepage": "https://github.com/sudevschiz/pstack-agy-plugin",
+  "repository": "https://github.com/sudevschiz/pstack-agy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "workflow",
+    "principles",
+    "agent-style",
+    "subagents",
+    "unslop"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "upstream_repo": "cursor/plugins",
+  "upstream_subpath": "pstack",
+  "upstream_sha": "eb55343ae3a4756eb49fee9367d1e870992414b4",
+  "upstream_date": "2026-11-30T20:23:52Z",
+  "upstream_version": "0.15.50",
+  "upstream_message": "docs(pstack): tighten statechart skill prose (#1389)",
+  "last_synced_at": "2026-12-02T23:23:00Z"
+}
